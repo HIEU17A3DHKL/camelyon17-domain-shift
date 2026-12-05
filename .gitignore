@@ -1,0 +1,29 @@
+# Môi trường ảo & cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Dữ liệu WILDS & trọng số / kết quả thô nặng
+data/
+wilds_data/
+*.pt
+*.pth
+*.ckpt
+outputs/
+
+# File tạm sinh ra khi biên dịch LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lot
+*.lof
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.nav
+*.snm
+*.vrb

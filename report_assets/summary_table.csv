@@ -1,0 +1,7 @@
+Experiment,Best_Epoch,ID_Val_Acc,OOD_Val_Acc,OOD_Test_Acc,OOD_Test_F1,OOD_Test_AUROC,Domain_Gap_ID_minus_OOD (%)
+E1_densenet_erm_noaug,5,78.95,84.98,73.08,75.24,0.8065,5.87
+E2_resnet18_erm_noaug,1,87.45,83.18,71.45,66.6,0.7844,16.0
+E3_densenet_erm_geo,3,82.18,84.76,53.41,16.21,0.7506,28.76
+E4_densenet_erm_color,1,92.05,87.62,87.42,87.88,0.9514,4.63
+E5_densenet_erm_full,5,96.6,90.96,92.62,92.6,0.9759,3.98
+E6_densenet_groupdro_full,5,94.7,88.84,93.14,92.78,0.9798,1.56
